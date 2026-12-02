@@ -1,0 +1,43 @@
+# =====================================================================
+# CODEOWNERS — InvoAS/knowledge
+# =====================================================================
+#
+# Standard struktur for alle repoer i InvoAS. Filen har to deler:
+#
+# 1. PRODUKT-/MODUL-EIERSKAP (governance — kun kommentarer)
+#    Hvilke produkter/moduler repoet inngår i, og hvem som er
+#    produkteier. Én linje per produkt/modul. En delt komponent får én
+#    linje per produkt som bruker den.
+#    Produkteier må være fra Administrasjon, Salg eller Prosjektledelse
+#    — ikke utvikler eller konsulent.
+#    Denne filen er eneste kilde til produkteierskap.
+#
+# 2. TEKNISKE CODE OWNERS (håndheves av GitHub)
+#    Hvem som må godkjenne endringer. Org-policy:
+#    devops-migrate-to-github/docs/github-org-governance.md, seksjon 3.
+#    - Kun enkeltpersoner — aldri team-referanser.
+#    - Minst to eiere per regel. GitHub lar ingen godkjenne egen PR, så
+#      med bare én eier kan eierens egne PR-er ikke merges uten bypass.
+#    - Førstnevnte regnes som primary, den andre som secondary. For
+#      GitHub er de likestilte: godkjenning fra én av dem er nok.
+#    - Alle oppførte må ha minst Write-tilgang — ellers ignorerer
+#      GitHub regelen stille.
+#    - Kritiske paths eies av utviklere med Principal-status
+#      (medlemskap i invo-principals-teamet).
+#    - Siste matchende regel vinner — generell regel først, spesifikke
+#      paths etterpå.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 1. Produkt-/modul-eierskap
+# ---------------------------------------------------------------------
+# Product/Module: | Product Owner:
+# TBD | TBD
+
+# ---------------------------------------------------------------------
+# 2. Tekniske code owners
+# ---------------------------------------------------------------------
+# TBD: eierne er ikke bestemt ennå. Fyll inn minst to personbrukere med
+# Write-tilgang og fjern '#' foran regelen under. Til da har repoet
+# ingen code owners, og GitHub ber ikke om review automatisk.
+# * @<primary> @<secondary>
