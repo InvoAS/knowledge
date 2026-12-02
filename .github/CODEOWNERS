@@ -20,8 +20,8 @@
 #      med bare én eier kan eierens egne PR-er ikke merges uten bypass.
 #    - Førstnevnte regnes som primary, den andre som secondary. For
 #      GitHub er de likestilte: godkjenning fra én av dem er nok.
-#    - Alle oppførte må ha minst Write-tilgang — ellers ignorerer
-#      GitHub regelen stille.
+#    - Alle oppførte må ha minst Write-tilgang. Eiere uten tilstrekkelig
+#      tilgang ignoreres; gyldige eiere på samme regel gjelder fortsatt.
 #    - Kritiske paths eies av utviklere med Principal-status
 #      (medlemskap i invo-principals-teamet).
 #    - Siste matchende regel vinner — generell regel først, spesifikke
