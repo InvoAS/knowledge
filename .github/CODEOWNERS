@@ -39,7 +39,3 @@
 # ---------------------------------------------------------------------
 # Overordnet eier for hele repoet
 * @chrisflem @tor-age 
-# TBD: eierne er ikke bestemt ennå. Fyll inn minst to personbrukere med
-# Write-tilgang og fjern '#' foran regelen under. Til da har repoet
-# ingen code owners, og GitHub ber ikke om review automatisk.
-# * @<primary> @<secondary>
